@@ -174,6 +174,7 @@
 | comciat | BT资源 | http://comicat.org/ |
 | 樱花动漫 | 度盘资源 | http://www.yxdm.tv/ |
 | nicemoe | 在线看 | https://www.nicemoe.com/ |
+| vivyTV | 在线看 ✅已验证 | https://vivyv.com/ |
 | 琉璃神社 动画 | 里表混杂 | https://dlilib.com/ |
 
 ### 里番
@@ -303,7 +304,7 @@
 
 ---
 
-## 🔒 已验证补充站（来自 t46719，楼主亲自验过）
+## 🔒 已验证补充站（来自 t46719 和社区投稿）
 
 ### 图站
 | 站点 | 说明 | 地址 |
@@ -318,6 +319,7 @@
 | 次元岛 | 写真图集 ✅已验证 | http://ciyuandao.com/ |
 | Cosplay中国 | COS写真 ✅已验证 | https://www.cosplay8.com/index.html |
 | Cos屋 | COS写真 ✅已验证 | https://www.cos5.com/index.html |
+| 嘿次元 | COS写真 ✅已验证 | https://www.hcytu.org/ |
 | Gelbooru | 标签搜图 ✅已验证 | https://gelbooru.com/ |
 
 ### 图+视频站
@@ -327,15 +329,6 @@
 | CosplayTele | Cosplay免费高质量 ✅已验证 | https://cosplaytele.com/category/video-cosplayy/ |
 | 魔都18 | 漫画/写真/视频 ✅已验证 | https://modu18.vip/ |
 | 变态网 | 综合 ✅已验证 | https://hentai44.com/category/hentai-pics/ |
-
----
-
-## 社区投稿
-
-| 站点 | 类别 | 地址 |
-|------|------|------|
-| 嘿次元 | Cosplay / 写真图集 ✅已验证 | https://www.hcytu.org/ |
-| vivyTV | 动画在线索引 ✅已验证 | https://vivyv.com/ |
 
 ---
 
