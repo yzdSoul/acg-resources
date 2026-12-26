@@ -334,8 +334,8 @@
 
 | 站点 | 类别 | 地址 |
 |------|------|------|
-| 嘿次元 | Cosplay / 写真图集 | https://www.hcytu.org/ |
-| vivyTV | 动画在线索引 | https://vivyv.com/ |
+| 嘿次元 | Cosplay / 写真图集 ✅已验证 | https://www.hcytu.org/ |
+| vivyTV | 动画在线索引 ✅已验证 | https://vivyv.com/ |
 
 ---
 
